@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Você ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff6a88, #ff99ac);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 35px 25px;
+            border-radius: 25px;
+            max-width: 420px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.25);
+        }
+
+        h1 {
+            margin-top: 10px;
+            font-size: 2.3em;
+        }
+
+        p {
+            font-size: 1.15em;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 3.2em;
+            animation: pulse 1.4s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+            100% { transform: scale(1); }
+        }
+
+        .assinatura {
+            margin-top: 20px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+
+        <h1>Para você, meu amor</h1>
+
+        <p>
+            Eu fiz esse site só para te lembrar  
+            o quanto você é importante para mim.
+        </p>
+
+        <p>
+            Cada sorriso seu ilumina meus dias,  
+            e cada momento ao seu lado faz tudo valer a pena.
+        </p>
+
+        <p>
+            Eu te amo mais do que palavras conseguem explicar.
+        </p>
+
+        <div class="assinatura">
+            — Guilherme 💕
+        </div>
+    </div>
+
+</body>
+</html>
